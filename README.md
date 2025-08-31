@@ -19,7 +19,7 @@ All tasks are saved in a JSON file (tasks.json) so they persist between runs.
 Clone this repo and navigate to the folder:
 
 ```bash
-git clone https://github.com/<your-username>/<repo-name>.git
-cd <repo-name>
+git clone https://github.com/<kartik>/<to-do-list>.git
+cd <to-do-list>
 
 
